@@ -1,0 +1,7 @@
+*
+!package.json
+!LICENSE
+!bin
+!bin/**
+!src
+!src/**
