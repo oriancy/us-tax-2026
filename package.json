@@ -1,0 +1,50 @@
+{
+  "name": "@oriancy/us-tax-2026",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2026 U.S. tax CLI & stdio MCP server (OBBBA Pub. L. 119-21, IRS Rev. Proc. 2025-32, SALT $40.4K cliff, S-Corp QBI §199A, $72K Mega Backdoor Roth, Form 1040-ES Safe Harbor & 72.5c/76c split mileage).",
+  "type": "module",
+  "main": "./src/calculators.mjs",
+  "bin": {
+    "us-tax-2026": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "test": "node --test test/cli-mcp.test.mjs"
+  },
+  "keywords": [
+    "us-tax",
+    "2026-tax",
+    "1099",
+    "s-corp",
+    "salt-deduction",
+    "obbba",
+    "qbi",
+    "1040-es",
+    "mega-backdoor-roth",
+    "tax-calculator",
+    "mcp",
+    "mcp-server",
+    "personal-finance",
+    "freelance",
+    "irs"
+  ],
+  "author": "Oriancy <contact@oriancy.com> (https://ledgerandlaw.oriancy.com/)",
+  "license": "MIT",
+  "homepage": "https://ledgerandlaw.oriancy.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oriancy/us-tax-2026.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

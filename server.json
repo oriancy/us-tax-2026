@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oriancy/us-tax-2026",
+  "title": "US Tax 2026 Calculator MCP (Ledger & Law)",
+  "description": "100% offline, zero-dependency 2026 U.S. tax engine MCP server (OBBBA Pub. L. 119-21 SALT cliff, S-Corp QBI §199A, Form 1040-ES Safe Harbor, $72K Mega Backdoor Roth & split-year mileage).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/oriancy/us-tax-2026",
+    "source": "github"
+  },
+  "websiteUrl": "https://ledgerandlaw.oriancy.com/",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@oriancy/us-tax-2026",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--mcp",
+          "description": "Start the deterministic 2026 U.S. tax calculator stdio MCP server (zero egress)"
+        }
+      ]
+    }
+  ]
+}
