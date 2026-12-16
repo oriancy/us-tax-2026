@@ -5,7 +5,9 @@
  * Educational modeling only — not personalized tax, legal, or investment advice.
  */
 
+import fs from 'node:fs';
 import readline from 'node:readline';
+import { fileURLToPath } from 'node:url';
 import {
   calculateJan15Penalty2026,
   calculateMegaBackdoorRoth,
@@ -15,7 +17,7 @@ import {
   computeSafeHarbor2026,
 } from '../src/calculators.mjs';
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.3';
 const DISCLAIMER = 'Educational estimate only (Pub. L. 119-21 / IRS Rev. Proc. 2025-32 / Notice 2025-67 / IR-2026-144). Not tax, legal, or investment advice.';
 const LINKS = {
   web: 'https://ledgerandlaw.oriancy.com/',
@@ -278,6 +280,13 @@ Interactive Web & iOS v1.2 App: https://ledgerandlaw.oriancy.com/`);
   return res;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+const isDirectRun = process.argv[1] && (() => {
+  try {
+    return fs.realpathSync(fileURLToPath(import.meta.url)) === fs.realpathSync(process.argv[1]);
+  } catch {
+    return import.meta.url === `file://${process.argv[1]}`;
+  }
+})();
+if (isDirectRun) {
   runCli();
 }

@@ -3,7 +3,7 @@
   "name": "io.github.oriancy/us-tax-2026",
   "title": "US Tax 2026 Calculator MCP (Ledger & Law)",
   "description": "Offline, zero-dep 2026 U.S. tax MCP: OBBBA SALT cliff, S-Corp QBI, 1099 Safe Harbor & $72K Roth.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "repository": {
     "url": "https://github.com/oriancy/us-tax-2026",
     "source": "github"
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "@oriancy/us-tax-2026",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "transport": {
         "type": "stdio"
       },
