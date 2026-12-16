@@ -57,7 +57,7 @@ test('glama.json and Dockerfile satisfy Glama non-root stdio MCP packaging requi
   assert.equal(glama.$schema, 'https://glama.ai/mcp/schemas/server.json');
   assert.ok(Array.isArray(glama.maintainers) && glama.maintainers.length >= 2);
   assert.equal(new Set(glama.maintainers).size, glama.maintainers.length);
-  assert.deepEqual(glama.maintainers, ['oriancy', 'sebastienborne42400']);
+  assert.deepEqual(glama.maintainers, ['oriancy', 'sebastienborne42']);
 
   const dockerfile = fs.readFileSync(path.join(REPO_ROOT, 'Dockerfile'), 'utf8');
   assert.match(dockerfile, /^FROM\s+node:22-alpine\b/m);
