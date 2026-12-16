@@ -1,0 +1,15 @@
+{
+  "parity": "7/7 CLI + 4/4 MCP exact (tol<=1e-9)",
+  "mcpSession": {
+    "node": {
+      "p50Ms": 35.12,
+      "peakRssMb": 41.8
+    },
+    "rust": {
+      "p50Ms": 2.44,
+      "peakRssMb": 2.22
+    },
+    "speedupX": 14.4
+  },
+  "binarySizeMb": 0.6
+}

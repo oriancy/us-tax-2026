@@ -1,0 +1,18 @@
+# syntax=docker/dockerfile:1
+
+FROM rust:1-alpine AS builder
+RUN apk add --no-cache musl-dev
+WORKDIR /build
+COPY rust/us-tax-rs/Cargo.toml rust/us-tax-rs/Cargo.lock ./
+COPY rust/us-tax-rs/src ./src
+RUN cargo build --release --locked
+
+FROM scratch AS runtime
+LABEL org.opencontainers.image.title="us-tax-2026 MCP Server (Rust Native)" \
+      org.opencontainers.image.description="Zero-egress 2026 U.S. Tax Engine stdio MCP server (OBBBA / IRS 2026)." \
+      org.opencontainers.image.source="https://github.com/oriancy/us-tax-2026" \
+      org.opencontainers.image.licenses="MIT"
+ENV DO_NOT_TRACK=1
+COPY --from=builder /build/target/release/us-tax-2026 /us-tax-2026
+USER 65532:65532
+ENTRYPOINT ["/us-tax-2026", "--mcp"]
