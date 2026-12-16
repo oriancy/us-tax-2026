@@ -1,6 +1,7 @@
 {
   "name": "@oriancy/us-tax-2026",
-  "version": "1.0.1",
+  "mcpName": "io.github.oriancy/us-tax-2026",
+  "version": "1.0.2",
   "description": "Zero-dependency 2026 U.S. tax CLI & stdio MCP server (OBBBA Pub. L. 119-21, IRS Rev. Proc. 2025-32, SALT $40.4K cliff, S-Corp QBI §199A, $72K Mega Backdoor Roth, Form 1040-ES Safe Harbor & 72.5c/76c split mileage).",
   "type": "module",
   "main": "./src/calculators.mjs",
