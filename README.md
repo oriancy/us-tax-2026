@@ -1,5 +1,7 @@
 # `@oriancy/us-tax-2026` — 2026 U.S. Tax Engine CLI & MCP Server
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/@oriancy/us-tax-2026/badge)](https://glama.ai/mcp/servers/@oriancy/us-tax-2026)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
