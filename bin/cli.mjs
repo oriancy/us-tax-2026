@@ -141,11 +141,12 @@ export function handleMcpMessage(msg) {
         protocolVersion: '2024-11-05',
         capabilities: { tools: {} },
         serverInfo: { name: 'us-tax-2026', version: VERSION },
+        instructions: 'Deterministic 2026 U.S. Federal Tax Engine (100% offline, read-only, zero telemetry, OBBBA 2026 brackets/SALT/QBI/Solo 401k/1099/mileage). Use the narrowest matching calculator tool; all tools are pure read-only JSON computations with no external side effects.',
       },
     };
   }
   if (method === 'tools/list') {
-    return { jsonrpc: '2.0', id, result: { tools: MCP_TOOLS } };
+    return { jsonrpc: '2.0', id, result: { tools: MCP_TOOLS.map((t) => ({ annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }, ...t })) } };
   }
   if (method === 'tools/call') {
     try {
