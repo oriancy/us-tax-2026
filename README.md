@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-oriancy-us-tax-2026-62fe152e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-oriancy-us-tax-2026-62fe152e)
+
 **100% offline, zero-dependency, primary-source 2026 U.S. tax calculator CLI & local stdio MCP server** for Claude Desktop, Cursor, Windsurf, and terminal workflows.
 
 Built from the deterministic JavaScript engine powering **[Ledger & Law](https://ledgerandlaw.oriancy.com/)**.
